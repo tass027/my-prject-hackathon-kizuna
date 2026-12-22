@@ -8,7 +8,7 @@
 ![Vite](https://img.shields.io/badge/Vite-PWA-d9482b?style=flat-square&logo=vite&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-Realtime-8a5208?style=flat-square&logo=supabase&logoColor=white)
 ![Tesseract.js](https://img.shields.io/badge/Tesseract.js-OCR-46632a?style=flat-square)
-![Tests](https://img.shields.io/badge/Tests-37%20passing-1d5da0?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-39%20passing-1d5da0?style=flat-square)
 ![Languages](https://img.shields.io/badge/FR%20%2F%20EN%20%2F%20AR-d9482b?style=flat-square)
 
 **See every home, so we never have to cut a whole neighbourhood.**
@@ -146,7 +146,7 @@ Households face a second trap: above **200 kWh a month, all of their consumption
 | Open-Meteo | 3-day weather forecast |
 | PVGIS | Solar production estimate |
 | OpenAI (server-side) | Aaddad assistant |
-| node:test | 37 unit tests |
+| node:test | 39 unit tests |
 
 ### Load shedding rules
 
@@ -203,8 +203,8 @@ Households face a second trap: above **200 kWh a month, all of their consumption
 **Prerequisites:** Node.js 18 or later.
 
 ```bash
-git clone https://github.com/iness33/hackaton_Kizuna.git
-cd hackaton_Kizuna
+git clone https://github.com/tass027/my-prject-hackathon-kizuna.git
+cd my-prject-hackathon-kizuna
 npm install
 npm run dev
 ```
@@ -276,12 +276,12 @@ To deploy from scratch: on [vercel.com](https://vercel.com), **Add New → Proje
 npm test
 ```
 
-37 tests with Node.js `node:test`: calculations, weather, solar, STEG aggregation and privacy rules, grid and load shedding (limit before cutting, priority homes never touched, every action announced ahead, solar gains).
+39 tests with Node.js `node:test`: calculations, weather, solar, STEG aggregation and privacy rules, grid and load shedding (limit before cutting, priority homes never touched, every action announced ahead, solar gains).
 
 ## Project structure
 
 ```
-hackaton_Kizuna/
+my-prject-hackathon-kizuna/
 ├── public/assets/        # Logo, Aaddad (3 moods), Kizuna bridge, patterns
 ├── src/
 │   ├── pages/            # Bienvenue, Accueil, Releve, Simulateur, Kakeibo, Kizuna, Reclamation, Steg
@@ -320,11 +320,13 @@ File and folder names are in French, the team's working language.
 
 ## Team
 
+Team repository of the hackathon: [iness33/hackaton_Kizuna](https://github.com/iness33/hackaton_Kizuna).
+
 | Role | Member | Scope |
 |---|---|---|
-| Front end | Tasnim Elmehrabi | `src/pages/*`, `src/components/*`, `src/styles/*` |
+| Front end | Tasnim Elmehrabi ([GitHub](https://github.com/tass027)) | `src/pages/*`, `src/components/*`, `src/styles/*` |
 | Back end, calculations, Kizuna | ines.sefi | `src/lib/calcul.js`, `src/lib/db.js`, `src/lib/store.jsx`, `supabase/` |
-| OCR, evidence, PDF, pitch | Yesmine Dhouib ([GitHub](https://github.com/tass027)) | `src/lib/ocr.js`, `src/lib/preuve.js`, `src/lib/pdf.js` |
+| OCR, evidence, PDF, pitch | Yesmine Dhouib | `src/lib/ocr.js`, `src/lib/preuve.js`, `src/lib/pdf.js` |
 
 ---
 
